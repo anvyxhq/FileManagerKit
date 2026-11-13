@@ -17,7 +17,7 @@ let package = Package(
         .library(name: "AnvyxFileKit", targets: ["AnvyxFileKit"]),
     ],
     targets: [
-        .target(name: "AnvyxFileKit", swiftSettings: concurrencyBaseline),
+        .target(name: "AnvyxFileKit", resources: [.process("PrivacyInfo.xcprivacy")], swiftSettings: concurrencyBaseline),
         .testTarget(name: "AnvyxFileKitTests", dependencies: ["AnvyxFileKit"], swiftSettings: concurrencyBaseline),
     ]
 )

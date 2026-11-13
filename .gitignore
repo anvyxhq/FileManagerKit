@@ -1,7 +1,13 @@
+# macOS
 .DS_Store
-.build/
+
+# Swift Package Manager
+/.build
+/Packages
 .swiftpm/
 Package.resolved
+
+# Xcode
 xcuserdata/
 *.xcuserstate
 DerivedData/

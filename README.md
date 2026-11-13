@@ -4,7 +4,7 @@ A small base for a "My Files" screen: list, sort, multi-select, and file
 operations (create folder, save, rename, move, copy, duplicate, delete) with
 Files-app-style collision naming — behind a testable port.
 
-[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
+[![Swift](https://img.shields.io/badge/Swift-6.2+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-blue.svg)](https://developer.apple.com/ios/)
 [![SPM](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)](https://swift.org/package-manager/)
 
@@ -20,13 +20,15 @@ Files-app-style collision naming — behind a testable port.
 - **`FileThumbnail`** — QuickLook thumbnails for any file type.
 
 > Merge is format-specific (e.g. combining PDFs) — feed `selectedItems` to
-> [PDFKitWrapper](https://github.com/theanvyx/PDFKitWrapper)'s `PDFDocument.merged`.
+> `PDFDocument.merged` from [DocumentKit](https://github.com/anvyxhq/DocumentKit)'s `AnvyxPDFKit`.
 
 ## Installation
 
 ```swift
-.package(url: "https://github.com/theanvyx/FileManagerKit.git", branch: "main")
+.package(url: "https://github.com/anvyxhq/FileManagerKit.git", branch: "main")
 ```
+
+> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
 
 ## Usage
 
@@ -64,7 +66,7 @@ Inject a temp-directory `DocumentFileStore(root:)` in tests — no real Document
 
 ## Requirements
 
-- iOS 17+ · Swift 5.9+
+- iOS 17+ · Swift 6.2+ (Xcode 26+)
 
 ## License
 
