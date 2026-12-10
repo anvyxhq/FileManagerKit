@@ -19,16 +19,13 @@ Files-app-style collision naming — behind a testable port.
 - **`FileClipboard`** — shared **cut / copy / paste** across folders.
 - **`FileThumbnail`** — QuickLook thumbnails for any file type.
 
-> Merge is format-specific (e.g. combining PDFs) — feed `selectedItems` to
-> `PDFDocument.merged` from [DocumentKit](https://github.com/anvyxhq/DocumentKit)'s `AnvyxPDFKit`.
-
 ## Installation
 
 ```swift
 .package(url: "https://github.com/anvyxhq/FileManagerKit.git", branch: "main")
 ```
 
-> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
+> The latest tagged release uses the old module names, not the `Anvyx*` names. Use the `main` branch until the next tagged release.
 
 ## Usage
 
